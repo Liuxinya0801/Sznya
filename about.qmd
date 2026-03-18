@@ -1,0 +1,50 @@
+---
+title: "刘鑫雅的个人网站"
+format: 
+  html:
+    toc: true
+    toc-depth: 3
+    toc-location: body
+    toc-expand: 2
+    toc-scroll: true
+---
+
+![我的头像](1.JPG){width="200" style="border-radius: 50%; display: block; margin: 0 auto 20px;"}
+
+## 个人简介
+
+我是一名热爱技术的开发者，专注于使用现代工具和技术来构建高质量的软件产品。我的兴趣包括：
+
+
+- **数据科学**：使用 R、Python 等工具进行数据分析和可视化。
+- **文档编写**：使用 Markdown、Quarto 等工具编写清晰、美观的文档。
+
+## 教育背景
+
+- **学校**：华中农业大学（在读）
+- **时间**：2025 - 2028
+
+## 研究方向
+
+高效农药降解菌
+微生物修复
+
+## 技能
+
+- **编程语言**：JavaScript、Python、R、Java
+- **前端技术**：HTML、CSS、React、Vue.js
+- **后端技术**：Node.js、Express、Django
+- **数据库**：MySQL、MongoDB
+- **工具**：Git、Docker、VS Code
+
+### 个人博客网站
+使用 Quarto 和 GitHub Pages 搭建的个人博客网站，用于分享技术文章和学习心得。
+
+### 数据分析项目
+使用 Python 进行数据分析，生成可视化报告。
+
+## 联系方式
+
+- 邮箱：1440072945@qq.com
+- GitHub：[https://github.com/example](https://github.com/example)
+- LinkedIn：[https://www.linkedin.com/in/example](https://www.linkedin.com/in/example)

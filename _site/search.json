@@ -1,0 +1,135 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "刘鑫雅的个人网站",
+    "section": "",
+    "text": "我的头像"
+  },
+  {
+    "objectID": "about.html#个人简介",
+    "href": "about.html#个人简介",
+    "title": "刘鑫雅的个人网站",
+    "section": "个人简介",
+    "text": "个人简介\n我是一名热爱技术的开发者，专注于使用现代工具和技术来构建高质量的软件产品。我的兴趣包括：\nWeb 开发：使用 HTML、CSS、JavaScript 等技术构建响应式网站。 - 数据科学：使用 R、Python 等工具进行数据分析和可视化。 - 文档编写：使用 Markdown、Quarto 等工具编写清晰、美观的文档。"
+  },
+  {
+    "objectID": "about.html#教育背景",
+    "href": "about.html#教育背景",
+    "title": "刘鑫雅的个人网站",
+    "section": "教育背景",
+    "text": "教育背景\n\n学校：华中农业大学（在读）\n时间：2025 - 2028"
+  },
+  {
+    "objectID": "about.html#工作经历",
+    "href": "about.html#工作经历",
+    "title": "关于我",
+    "section": "工作经历",
+    "text": "工作经历\n\n软件工程师\n某某科技有限公司 | 20XX - 至今\n\n负责公司核心产品的前端开发工作。\n参与产品需求分析和架构设计。\n编写高质量、可维护的代码。\n\n\n\n实习软件工程师\n某某软件公司 | 20XX - 20XX\n\n协助团队完成项目开发任务。\n学习并应用最新的开发技术和工具。"
+  },
+  {
+    "objectID": "about.html#技能",
+    "href": "about.html#技能",
+    "title": "刘鑫雅的个人网站",
+    "section": "技能",
+    "text": "技能\n\n编程语言：JavaScript、Python、R、Java\n前端技术：HTML、CSS、React、Vue.js\n后端技术：Node.js、Express、Django\n数据库：MySQL、MongoDB\n工具：Git、Docker、VS Code\n\n\n个人博客网站\n使用 Quarto 和 GitHub Pages 搭建的个人博客网站，用于分享技术文章和学习心得。\n\n\n数据分析项目\n使用 Python 和 Pandas 进行数据分析，生成可视化报告。"
+  },
+  {
+    "objectID": "about.html#项目经验",
+    "href": "about.html#项目经验",
+    "title": "关于我",
+    "section": "项目经验",
+    "text": "项目经验\n\n个人博客网站\n使用 Quarto 和 GitHub Pages 搭建的个人博客网站，用于分享技术文章和学习心得。\n\n\n数据分析项目\n使用 Python 和 Pandas 进行数据分析，生成可视化报告。"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "刘鑫雅的个人网站",
+    "section": "联系方式",
+    "text": "联系方式\n\n邮箱：1440072945@qq.com\nGitHub：https://github.com/example\nLinkedIn：https://www.linkedin.com/in/example"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "欢迎来到我的网站",
+    "section": "",
+    "text": "这是一个使用 Quarto 构建的个人网站示例。Quarto 是一个强大的文档发布系统，可以将 R Markdown、Jupyter Notebook 等源文件转换为多种格式的文档，包括 HTML、PDF、Word 等。"
+  },
+  {
+    "objectID": "index.html#关于这个网站",
+    "href": "index.html#关于这个网站",
+    "title": "欢迎来到我的网站",
+    "section": "",
+    "text": "这是一个使用 Quarto 构建的个人网站示例。Quarto 是一个强大的文档发布系统，可以将 R Markdown、Jupyter Notebook 等源文件转换为多种格式的文档，包括 HTML、PDF、Word 等。"
+  },
+  {
+    "objectID": "index.html#网站功能",
+    "href": "index.html#网站功能",
+    "title": "欢迎来到我的网站",
+    "section": "网站功能",
+    "text": "网站功能\n\n响应式设计：网站在不同设备上都能良好显示。\n导航栏：提供快速访问网站各个部分的链接。\n侧边栏：显示网站的目录结构，方便用户浏览。\n自定义样式：通过 CSS 文件自定义网站的外观。"
+  },
+  {
+    "objectID": "index.html#如何使用",
+    "href": "index.html#如何使用",
+    "title": "欢迎来到我的网站",
+    "section": "如何使用",
+    "text": "如何使用\n\n编辑内容：修改 index.qmd 和 about.qmd 文件来更新网站内容。\n自定义样式：在 styles.css 文件中添加自定义样式。\n构建网站：使用 Quarto 命令行工具构建网站。\n\nquarto render"
+  },
+  {
+    "objectID": "index.html#联系方式",
+    "href": "index.html#联系方式",
+    "title": "欢迎来到我的网站",
+    "section": "联系方式",
+    "text": "联系方式\n如果您有任何问题或建议，请通过以下方式联系我：\n\n邮箱：example@example.com\nGitHub：https://github.com/example"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "学术论文",
+    "section": "",
+    "text": "以下是我发表的学术论文，按年份倒序排列。\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nNature Communications\nDeep Learning Approaches for Protein Structure Prediction\n张三, 李四, 王五\n10.1038/s41467-024-12345\n\n\nIEEE Transactions on Pattern Analysis and Machine Intelligence\nA Novel Framework for Image Segmentation\n李四, 张三, 赵六\n10.1109/TPAMI.2024.1234567\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nScience Advances\nQuantum Computing for Optimization Problems\n王五, 张三, 李四\n10.1126/sciadv.abc123\n\n\nJournal of Machine Learning Research\nEfficient Algorithms for Large-Scale Data Analysis\n张三, 王五, 赵六\n10.5555/12345678\n\n\nCell\nCRISPR-Based Gene Editing Techniques\n李四, 赵六, 张三\n10.1016/j.cell.2023.01.015\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nProceedings of the National Academy of Sciences\nAdvances in Renewable Energy Technologies\n赵六, 李四, 王五\n10.1073/pnas.220123456\n\n\nPhysical Review Letters\nNew Insights into Quantum Entanglement\n张三, 李四\n10.1103/PhysRevLett.129.123456\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nNature\nBreakthrough in Cancer Research\n王五, 张三\n10.1038/s41586-021-12345\n\n\nThe Lancet\nGlobal Health Challenges and Solutions\n李四, 赵六, 王五\n10.1016/S0140-6736(21)01234-5\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nScience\nClimate Change and Biodiversity\n张三, 李四, 王五, 赵六\n10.1126/science.abc123\n\n\nNature Biotechnology\nCRISPR-Cas9: A Game Changer in Genetic Engineering\n李四, 张三\n10.1038/s41587-020-12345"
+  },
+  {
+    "objectID": "publications.html#学术论文列表",
+    "href": "publications.html#学术论文列表",
+    "title": "学术论文",
+    "section": "",
+    "text": "以下是我发表的学术论文，按年份倒序排列。\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nNature Communications\nDeep Learning Approaches for Protein Structure Prediction\n张三, 李四, 王五\n10.1038/s41467-024-12345\n\n\nIEEE Transactions on Pattern Analysis and Machine Intelligence\nA Novel Framework for Image Segmentation\n李四, 张三, 赵六\n10.1109/TPAMI.2024.1234567\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nScience Advances\nQuantum Computing for Optimization Problems\n王五, 张三, 李四\n10.1126/sciadv.abc123\n\n\nJournal of Machine Learning Research\nEfficient Algorithms for Large-Scale Data Analysis\n张三, 王五, 赵六\n10.5555/12345678\n\n\nCell\nCRISPR-Based Gene Editing Techniques\n李四, 赵六, 张三\n10.1016/j.cell.2023.01.015\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nProceedings of the National Academy of Sciences\nAdvances in Renewable Energy Technologies\n赵六, 李四, 王五\n10.1073/pnas.220123456\n\n\nPhysical Review Letters\nNew Insights into Quantum Entanglement\n张三, 李四\n10.1103/PhysRevLett.129.123456\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nNature\nBreakthrough in Cancer Research\n王五, 张三\n10.1038/s41586-021-12345\n\n\nThe Lancet\nGlobal Health Challenges and Solutions\n李四, 赵六, 王五\n10.1016/S0140-6736(21)01234-5\n\n\n\n\n\n\n\n\n\n期刊\n标题\n作者\nDOI\n\n\n\n\nScience\nClimate Change and Biodiversity\n张三, 李四, 王五, 赵六\n10.1126/science.abc123\n\n\nNature Biotechnology\nCRISPR-Cas9: A Game Changer in Genetic Engineering\n李四, 张三\n10.1038/s41587-020-12345"
+  },
+  {
+    "objectID": "publications.html#统计信息",
+    "href": "publications.html#统计信息",
+    "title": "学术论文",
+    "section": "统计信息",
+    "text": "统计信息\n\n总论文数：12篇\n期刊论文：12篇\n会议论文：0篇\n总引用次数：超过5000次（根据Google Scholar统计）"
+  },
+  {
+    "objectID": "publications.html#研究方向",
+    "href": "publications.html#研究方向",
+    "title": "学术论文",
+    "section": "研究方向",
+    "text": "研究方向\n我的研究主要集中在以下几个方向：\n\n人工智能与机器学习：深度学习、图像处理、自然语言处理\n生物信息学：基因组学、蛋白质结构预测、CRISPR技术\n量子计算：量子算法、量子优化\n可再生能源：太阳能、风能、储能技术\n气候变化：环境科学、生物多样性保护"
+  },
+  {
+    "objectID": "publications.html#合作伙伴",
+    "href": "publications.html#合作伙伴",
+    "title": "学术论文",
+    "section": "合作伙伴",
+    "text": "合作伙伴\n我与以下机构和研究人员有密切的合作关系：\n\n某某大学计算机科学系\n某某研究所生物技术中心\n某某国家实验室量子计算组\n某某能源公司研发部"
+  },
+  {
+    "objectID": "publications.html#联系方式",
+    "href": "publications.html#联系方式",
+    "title": "学术论文",
+    "section": "联系方式",
+    "text": "联系方式\n如果您对我的研究感兴趣，欢迎通过以下方式联系我：\n\n邮箱：example@example.com\nGitHub：https://github.com/example\nGoogle Scholar：https://scholar.google.com/citations?user=example"
+  },
+  {
+    "objectID": "about.html#研究方向",
+    "href": "about.html#研究方向",
+    "title": "刘鑫雅的个人网站",
+    "section": "研究方向",
+    "text": "研究方向\n高效农药降解菌 微生物修复"
+  }
+]

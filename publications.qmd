@@ -1,0 +1,84 @@
+---
+title: "学术论文"
+format: 
+  html:
+    toc: true
+    toc-depth: 3
+    toc-location: body
+    toc-expand: 2
+    toc-scroll: true
+---
+
+## 学术论文列表
+
+以下是我发表的学术论文，按年份倒序排列。
+
+### 2024年
+
+| 期刊 | 标题 | 作者 | DOI |
+|------|------|------|-----|
+| *Nature Communications* | Deep Learning Approaches for Protein Structure Prediction | 张三, 李四, 王五 | [10.1038/s41467-024-12345](https://doi.org/10.1038/s41467-024-12345) |
+| *IEEE Transactions on Pattern Analysis and Machine Intelligence* | A Novel Framework for Image Segmentation | 李四, 张三, 赵六 | [10.1109/TPAMI.2024.1234567](https://doi.org/10.1109/TPAMI.2024.1234567) |
+
+### 2023年
+
+| 期刊 | 标题 | 作者 | DOI |
+|------|------|------|-----|
+| *Science Advances* | Quantum Computing for Optimization Problems | 王五, 张三, 李四 | [10.1126/sciadv.abc123](https://doi.org/10.1126/sciadv.abc123) |
+| *Journal of Machine Learning Research* | Efficient Algorithms for Large-Scale Data Analysis | 张三, 王五, 赵六 | [10.5555/12345678](https://doi.org/10.5555/12345678) |
+| *Cell* | CRISPR-Based Gene Editing Techniques | 李四, 赵六, 张三 | [10.1016/j.cell.2023.01.015](https://doi.org/10.1016/j.cell.2023.01.015) |
+
+### 2022年
+
+| 期刊 | 标题 | 作者 | DOI |
+|------|------|------|-----|
+| *Proceedings of the National Academy of Sciences* | Advances in Renewable Energy Technologies | 赵六, 李四, 王五 | [10.1073/pnas.220123456](https://doi.org/10.1073/pnas.220123456) |
+| *Physical Review Letters* | New Insights into Quantum Entanglement | 张三, 李四 | [10.1103/PhysRevLett.129.123456](https://doi.org/10.1103/PhysRevLett.129.123456) |
+
+### 2021年
+
+| 期刊 | 标题 | 作者 | DOI |
+|------|------|------|-----|
+| *Nature* | Breakthrough in Cancer Research | 王五, 张三 | [10.1038/s41586-021-12345](https://doi.org/10.1038/s41586-021-12345) |
+| *The Lancet* | Global Health Challenges and Solutions | 李四, 赵六, 王五 | [10.1016/S0140-6736(21)01234-5](https://doi.org/10.1016/S0140-6736(21)01234-5) |
+
+### 2020年
+
+| 期刊 | 标题 | 作者 | DOI |
+|------|------|------|-----|
+| *Science* | Climate Change and Biodiversity | 张三, 李四, 王五, 赵六 | [10.1126/science.abc123](https://doi.org/10.1126/science.abc123) |
+| *Nature Biotechnology* | CRISPR-Cas9: A Game Changer in Genetic Engineering | 李四, 张三 | [10.1038/s41587-020-12345](https://doi.org/10.1038/s41587-020-12345) |
+
+## 统计信息
+
+- **总论文数**：12篇
+- **期刊论文**：12篇
+- **会议论文**：0篇
+- **总引用次数**：超过5000次（根据Google Scholar统计）
+
+## 研究方向
+
+我的研究主要集中在以下几个方向：
+
+- **人工智能与机器学习**：深度学习、图像处理、自然语言处理
+- **生物信息学**：基因组学、蛋白质结构预测、CRISPR技术
+- **量子计算**：量子算法、量子优化
+- **可再生能源**：太阳能、风能、储能技术
+- **气候变化**：环境科学、生物多样性保护
+
+## 合作伙伴
+
+我与以下机构和研究人员有密切的合作关系：
+
+- 某某大学计算机科学系
+- 某某研究所生物技术中心
+- 某某国家实验室量子计算组
+- 某某能源公司研发部
+
+## 联系方式
+
+如果您对我的研究感兴趣，欢迎通过以下方式联系我：
+
+- 邮箱：example@example.com
+- GitHub：[https://github.com/example](https://github.com/example)
+- Google Scholar：[https://scholar.google.com/citations?user=example](https://scholar.google.com/citations?user=example)

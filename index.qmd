@@ -1,0 +1,40 @@
+---
+title: "欢迎来到我的网站"
+author: "网站作者"
+date: "`r Sys.Date()`"
+format: 
+  html:
+    toc: true
+    toc-depth: 3
+    toc-location: body
+    toc-expand: 2
+    toc-scroll: true
+---
+
+## 关于这个网站
+
+这是一个使用 Quarto 构建的个人网站示例。Quarto 是一个强大的文档发布系统，可以将 R Markdown、Jupyter Notebook 等源文件转换为多种格式的文档，包括 HTML、PDF、Word 等。
+
+## 网站功能
+
+- **响应式设计**：网站在不同设备上都能良好显示。
+- **导航栏**：提供快速访问网站各个部分的链接。
+- **侧边栏**：显示网站的目录结构，方便用户浏览。
+- **自定义样式**：通过 CSS 文件自定义网站的外观。
+
+## 如何使用
+
+1. **编辑内容**：修改 `index.qmd` 和 `about.qmd` 文件来更新网站内容。
+2. **自定义样式**：在 `styles.css` 文件中添加自定义样式。
+3. **构建网站**：使用 Quarto 命令行工具构建网站。
+
+```bash
+quarto render
+```
+
+## 联系方式
+
+如果您有任何问题或建议，请通过以下方式联系我：
+
+- 邮箱：example@example.com
+- GitHub：[https://github.com/example](https://github.com/example)
